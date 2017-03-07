@@ -1,0 +1,1 @@
+[Boyce's Class](https://github.com/thecogdoctor/BettterToneExample/wiki/Boyce's-Class) [Download and Install](https://github.com/thecogdoctor/BettterToneExample/wiki/Home-(Download-and-Install-Instructions))
